@@ -1,24 +1,28 @@
-# Hi, I'm Shekhar Chari 👋
+# Hi, I'm Shekhar Chari
 
-🎯 **Java Full Stack Developer (Fresher)**
-📍 India | 🚀 Open to Work
-
-## 🛠️ Tech Stack
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
-## 📌 Projects
-- 🎓 [Student Management System](https://github.com/shekharchari/student-management-system) — Java
-
-## 📈 Currently Learning
-- Spring Boot REST APIs
-- MySQL & JPA/Hibernate
-- Full Stack Development
-
-## 📫 Connect With Me
-- 💼 LinkedIn: www.linkedin.com/in/shekhar-chari-1b638b266
+Aspiring **Software Developer** building web apps and Java backend projects.
 
 ---
-⚡ *"Building one project at a time, one day at a time!"*
+
+## Tech Stack
+
+- **Languages:** Java, JavaScript, HTML5, CSS3, SQL
+- **Backend & Database:** Spring Boot, Spring Data JPA, MySQL, REST APIs
+- **Tools:** Git, GitHub, Maven, Postman
+
+---
+
+## Projects
+
+| Project | Description | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[Student Management System](https://github.com/shekharchari/student-management-system)** | RESTful CRUD API for managing student records (Add, View, Update, Delete) with Spring Data JPA and MySQL. | Java 17, Spring Boot, MySQL, Maven | [Code](https://github.com/shekharchari/student-management-system) |
+| **[ElectroBack](https://github.com/shekharchari/electroback)** | Responsive business website for electrical services with mobile-friendly UI and WhatsApp booking. | HTML5, CSS3, JavaScript | [Live Demo](https://shekharchari.github.io/electroback/) · [Code](https://github.com/shekharchari/electroback) |
+| **[Random Name Picker](https://github.com/shekharchari/-Random-Name-Picker)** | Random winner generator built as both a Java CLI app and an interactive web app with duplicate validation & round history. | Java, HTML5, CSS3, JavaScript | [Live Demo](https://shekharchari.github.io/-Random-Name-Picker/) · [Code](https://github.com/shekharchari/-Random-Name-Picker) |
+
+---
+
+## Connect With Me
+
+- **Email:** shekharchari709@gmail.com
+- **GitHub:** [@shekharchari](https://github.com/shekharchari)
